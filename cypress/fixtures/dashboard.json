@@ -1,0 +1,13 @@
+{
+  "dashboard_data": {
+    "job": "QA Engineer",
+    "location": "New York Sales Office",
+    "name": "Admin"
+  },
+
+  "status_record": {
+    "no_record_found": "No Records Found",
+    "records_found": "Records Found",
+    "record_found": "Record Found"
+  }
+}
